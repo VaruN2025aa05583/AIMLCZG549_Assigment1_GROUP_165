@@ -1,0 +1,9 @@
+role,application,eligible
+Data Analyst,Power BI,Yes
+Data Analyst,SAP Finance,No
+HR Executive,Workday,Yes
+Sales Executive,Salesforce,Yes
+Sales Executive,HubSpot,Yes
+Intern,Production Database,No
+Software Engineer,Jira,Yes
+Software Engineer,GitHub Enterprise,Yes
